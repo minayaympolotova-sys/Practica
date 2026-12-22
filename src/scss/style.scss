@@ -928,6 +928,165 @@ body {
   font-size: 18px;
 }
 
+@media (max-width: 1024px) {
+
+  .container {
+    width: 100%;
+    padding: 0 25px;
+  }
+
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .about {
+    padding: 50px 0;
+  }
+
+  .values {
+    gap: 20px;
+  }
+
+  .services-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonial-content {
+    gap: 30px;
+  }
+
+  .news-list {
+    gap: 20px;
+  }
+
+  .contact-content {
+    gap: 30px;
+  }
+
+  .footer-columns {
+    gap: 25px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 0 20px;
+  }
+
+
+  .header-nav__burger {
+    display: flex;
+  }
+
+  .header-nav__list {
+    display: none;
+  }
+
+  .header-nav__list.active {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #fff;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    z-index: 1000;
+  }
+
+
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+
+  .about {
+    padding: 40px 0;
+  }
+
+  .video-box {
+    width: 100%;
+  }
+
+  .values {
+    flex-direction: column;
+  }
+
+
+  .services {
+    padding: 40px 0;
+  }
+
+  .services-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+  .projects {
+    padding: 40px 0;
+  }
+
+  .project-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+  .testimonial-content {
+    flex-direction: column;
+  }
+
+  .testimonial-photo {
+    width: 100%;
+  }
+
+  
+  .news-list {
+    flex-direction: column;
+  }
+
+  .news-main,
+  .news-item {
+    width: 100%;
+  }
+
+ 
+  .contact-content {
+    flex-direction: column;
+  }
+
+  .contact-building,
+  .contact-form {
+    width: 100%;
+  }
+
+  
+  .footer-columns {
+    flex-wrap: wrap;
+  }
+}
+
 @import "header";
 @import "hero";
 @import "client";
