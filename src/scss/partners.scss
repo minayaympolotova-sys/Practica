@@ -1,0 +1,20 @@
+.partners-section {
+  padding: 60px 0 80px;
+  background-color: #F4F5F6;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.partner-logo {
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: #9A9CA5;
+  text-transform: uppercase;
+}

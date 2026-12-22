@@ -1,0 +1,65 @@
+.detalis-section {
+  background: url('../img/image\ \(1\).jpg') center/cover no-repeat;
+  padding: 80px 0;
+}
+
+.detalis-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.detalis-form-card {
+  background: #fff;
+  padding: 48px 40px;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 495px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+  font-size: 28px;
+  color: #1E212C;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #424551;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 16px;
+  background: #F4F5F7;
+  border: 1px solid #D7DADD;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: #424551;
+}
+
+.form-checkbox input {
+  accent-color: #FF5A30;
+  margin-top: 3px;
+}
+
+.detalis-form-card .btn-primary {
+  display: block;
+  margin: 0 auto;
+}
